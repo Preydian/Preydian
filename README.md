@@ -15,7 +15,7 @@ A cat-themed Pomodoro timer I built with my partner to help her stay focused and
 ### [Chartify](https://chartify-taupe.vercel.app/)
 Visualises how your Spotify listening habits shift over time by genre and mood via Last.FM. Tracks danceability, energy, and other traits across your listening history. It requires a Last.FM account and some sync time to get accurate with your personal data, but there's a demo mode if you just want to poke around.
 
-**Built with:** React, TypeScript, Supabase, Spotify API, Last.FM API, SoundCharts API, Vercel
+**Built with:** React, TypeScript, Next.JS, Supabase, Spotify API, Last.FM API, SoundCharts API, Vercel
 
 ## 🌐 Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raith-fullam/) 
