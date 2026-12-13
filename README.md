@@ -17,7 +17,7 @@ Catodoro+ is an optional one-off upgrade that adds workspace colours, focus soun
 **Built with:** React, TypeScript, Supabase, Three.js + Rapier (cat physics), Framer Motion, Stripe, Figma, Vercel
 
 ### [Dosh](https://dosh-alpha.vercel.app) (invite-only)
-https://github.com/user-attachments/assets/0932d821-6025-41bc-b7b1-a37281eef6ac
+https://github.com/user-attachments/assets/969481ba-e074-46c9-98ff-5fb9e7ea6ed7
 
 A fast, no-bloat spend tracker for a household, built because the budgeting apps I tried were slow and full of promos, upsells and features I didn't need. Dosh does less, but it's quicker and more flexible: you build the budget from your own groups instead of fixed categories, one payment can be split across several (rent plus bills, say), and once you tell it what a merchant is, it remembers for every future purchase. Bank transactions arrive automatically by email, and it spots your subscriptions and flags when one quietly goes up in price. There's an Android app too.
 
