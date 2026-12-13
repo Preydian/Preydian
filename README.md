@@ -7,15 +7,28 @@ I enjoy guitar, football, music, and snowboarding/skiing.
 
 ## 🚀 Projects (the survivors)
 
-### [Catodoro](https://catodoro.vercel.app/)
-A cat-themed Pomodoro timer I built with my partner to help her stay focused and motivated while studying and working on personal projects. She loves cats, so naturally it had to include her loveable hand drawn cats and awesome UI/UX designs. Also it has falling cat physics!! Check out the Catbook in the top right to meet the whole crew.
+### [Catodoro](https://catodoro.app)
+https://github.com/user-attachments/assets/bacd6bb1-4f4e-4d74-bafc-319ebd1f38c7
 
-**Built with:** React, TypeScript, Supabase, Figma, Framer-motion, Vercel
+A cat-themed Pomodoro timer I built with my partner to help her stay focused and motivated while studying and working on personal projects. She loves cats, so naturally it had to include her loveable hand drawn cats and awesome UI/UX designs. Finish a session and a cat lands on your timer, then drag it, throw it and pile it up with the rest. Also it has falling cat physics!! There are 12 cats to collect: check out the Cat Book in the top right to meet the whole crew. No account needed to try it.
 
-### [Chartify](https://chartify-taupe.vercel.app/)
-Visualises how your Spotify listening habits shift over time by genre and mood via Last.FM. Tracks danceability, energy, and other traits across your listening history. It requires a Last.FM account and some sync time to get accurate with your personal data, but there's a demo mode if you just want to poke around.
+Catodoro+ is an optional one-off upgrade that adds workspace colours, focus sounds, deeper stats and widgets in your colours.
 
-**Built with:** React, TypeScript, Next.JS, Supabase, Spotify API, Last.FM API, SoundCharts API, Vercel
+**Built with:** React, TypeScript, Supabase, Three.js + Rapier (cat physics), Framer Motion, Stripe, Figma, Vercel
+
+### [Dosh](https://dosh-alpha.vercel.app) (invite-only)
+https://github.com/user-attachments/assets/0932d821-6025-41bc-b7b1-a37281eef6ac
+
+A fast, no-bloat spend tracker for a household, built because the budgeting apps I tried were slow and full of promos, upsells and features I didn't need. Dosh does less, but it's quicker and more flexible: you build the budget from your own groups instead of fixed categories, one payment can be split across several (rent plus bills, say), and once you tell it what a merchant is, it remembers for every future purchase. Bank transactions arrive automatically by email, and it spots your subscriptions and flags when one quietly goes up in price. There's an Android app too.
+
+**Built with:** Next.js, React, TypeScript, Tailwind CSS, Drizzle ORM, PostgreSQL (Neon), Zod, Expo / React Native, Vitest, Vercel
+
+### [Foinder](https://foinder.vercel.app)
+https://github.com/user-attachments/assets/ca468fd2-ad0c-4284-a334-21b593262a6e
+
+Finds the song in TikTok edits, corecore and hopecore videos, where the sound just says "original sound" and the music is buried under dialogue, voiceovers and film clips. It pulls the music out from under the talking, undoes sped-up and slowed versions, fingerprints every part of the video, and checks any song named in the caption or comments against the video's actual melody and chords. That matters because once an edit is sped up or slowed by more than about 5%, Shazam doesn't just miss: it confidently names the wrong song.
+
+**Built with:** Python, PyTorch + Demucs (source separation), FastAPI, Shazam (shazamio), yt-dlp, Supabase, Stripe, Vercel Sandbox
 
 ## 🌐 Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raith-fullam/) 
